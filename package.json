@@ -1,0 +1,21 @@
+{
+  "name": "runtime-reference-implementation",
+  "version": "0.1.0",
+  "description": "Reference implementation of execution runtime",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc && node dist/index.js",
+    "test": "tsc && node --test dist/tests/**/*.test.js",
+    "demo:success": "tsc && node dist/demos/scenario-success.js",
+    "demo:retry": "tsc && node dist/demos/scenario-retry.js",
+    "demo:approval": "tsc && node dist/demos/scenario-approval.js"
+  },
+  "keywords": ["runtime", "execution", "orchestration"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
